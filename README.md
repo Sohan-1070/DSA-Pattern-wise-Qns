@@ -43,6 +43,7 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 | ------- |
 | [0001-two-sum](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0004-median-of-two-sorted-arrays) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Hash Table
 |  |
@@ -65,6 +66,7 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
