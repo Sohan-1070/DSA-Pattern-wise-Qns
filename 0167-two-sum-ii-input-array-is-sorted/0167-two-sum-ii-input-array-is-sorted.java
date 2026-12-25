@@ -1,28 +1,24 @@
 class Solution {
     public int[] twoSum(int[] numbers, int target) {
 
-        ArrayList<Integer> arr = new ArrayList<>();
-        int first = 0;
-        int last = numbers.length - 1;
+        int start = 0;
+        int end = numbers.length - 1;
 
-        while(first < last)
-        {
-            int sum = numbers[first] + numbers[last];
+        while(start < end){
 
-            if(sum == target)
-            {
-                return new int[]{first + 1, last + 1};
+            int sum = numbers[start] + numbers[end];
+
+            if(sum == target){
+                return new int[]{start + 1, end + 1};
             }
-            else if(sum > target)
-            {
-                last--;
+            else if(sum < target){
+                start++;
             }
-            else
-            {
-                first++;
+            else{
+                end--;
             }
         }
 
-        return new int[]{};
+        return new int[]{-1, -1};
     }
-} 
+}
