@@ -45,6 +45,7 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 | [0004-median-of-two-sorted-arrays](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0977-squares-of-a-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,6 +69,7 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0977-squares-of-a-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -81,4 +83,8 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0004-median-of-two-sorted-arrays) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
