@@ -45,6 +45,7 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 | [0004-median-of-two-sorted-arrays](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0169-majority-element) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -52,6 +53,7 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 | [0001-two-sum](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -85,8 +87,18 @@ This repository contains solutions to Data Structures and Algorithms (DSA) quest
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0169-majority-element) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0169-majority-element) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0977-squares-of-a-sorted-array) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sohan-1070/DSA-Pattern-wise-Qns/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
